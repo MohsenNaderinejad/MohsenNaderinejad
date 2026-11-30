@@ -84,12 +84,14 @@ Picks regression tests by trading time against coverage. It reaches 99.77% of th
 | | |
 |---|---|
 | **Languages** | Python, C++17, C, Bash, GDScript |
-| **Systems** | Linux, TCP sockets, multithreading, lock-based concurrency, digital logic in Logisim, CMake, Make |
-| **Backend** | Django, Django REST Framework, REST API design, row-level locking with the Django ORM, SQLAlchemy, pytest |
-| **AI and optimization** | retrieval-augmented generation, LangChain, sentence-transformer embeddings, ant colony and genetic algorithms, integer programming with SciPy |
-| **Data and experiments** | NumPy, SciPy, Pandas, Matplotlib, Seaborn, Jupyter, nonparametric testing (Kruskal-Wallis, Mann-Whitney) |
-| **Workflow** | Git, GitHub Actions, LaTeX |
-| **Certificates** | Quera: [Backend with Django](https://quera.org/certificate/AA6ubH1V/), [Linux System Administration](https://quera.org/certificate/ioUx9Bpm/), [Data Analysis with Python](https://quera.org/certificate/TjLPxlct/), [Git](https://quera.org/certificate/yPqP1jO9/) |
+| **Networking and systems** | TCP sockets, multithreading, lock-based concurrency, digital logic design in Logisim |
+| **Reinforcement learning and optimization** | Q-learning, ant colony optimization, genetic algorithms, multi-objective optimization, integer programming (HiGHS), Kruskal-Wallis and Mann-Whitney tests |
+| **Backend** | Django, Django REST Framework, REST API design, Django ORM with row-level locking, SQLAlchemy, pytest |
+| **AI and LLM engineering** | retrieval-augmented generation, LangChain, sentence-transformers embeddings, LLM response evaluation and rubric design |
+| **Data analysis** | NumPy, SciPy, Pandas, Matplotlib, Seaborn, Jupyter |
+| **Infrastructure and tools** | Linux (Ubuntu), Git, GitHub, GitHub Actions CI/CD, nginx static serving, CMake, Make, LaTeX |
+| **Concepts** | object-oriented design, graph algorithms, complexity analysis |
+| **Certifications** | Quera: [Backend with Django](https://quera.org/certificate/AA6ubH1V/), [Linux System Administration](https://quera.org/certificate/ioUx9Bpm/), [Data Analysis with Python](https://quera.org/certificate/TjLPxlct/), [Git](https://quera.org/certificate/yPqP1jO9/) |
 
 ## Outside of code
 
