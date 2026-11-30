@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" xml:space="preserve" role="img" aria-label="Mohsen Naderinejad: boot log of projects and interests">
+<style>text{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}.n{font-size:34px;font-weight:700;fill:#eef0f3}.k{font-size:12px;fill:#6d7584;letter-spacing:1.5px}.l{white-space:pre;font-size:14.5px;fill:#b9c0cc;opacity:0;animation:in 16s infinite backwards}.ok{fill:#5cc8b8}.w{fill:#f2a541}.d{fill:#4a505c}.v{fill:#eef0f3}@keyframes in{0%{opacity:0}1.5%{opacity:1}86%{opacity:1}90%{opacity:0}100%{opacity:0}}.c{fill:#f2a541;animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="900" height="316" rx="12" fill="#0e0f12"/>
+<circle cx="24" cy="22" r="5" fill="#ff5f57"/><circle cx="42" cy="22" r="5" fill="#febc2e"/><circle cx="60" cy="22" r="5" fill="#28c840"/>
+<text class="k" x="84" y="26">mohsen@uni-tehran: ~ boot</text>
+<text class="n" x="32" y="76">Mohsen Naderinejad</text>
+<text class="k" x="34" y="98">CS · UNIVERSITY OF TEHRAN</text>
+<text class="l" x="32" y="130" style="animation-delay:0.3s"><tspan class="ok">[  OK  ]</tspan> probing hardware <tspan class="d">........</tspan> <tspan class="v">mano-basic-computer  16-bit, 37 subcircuits</tspan></text>
+<text class="l" x="32" y="154" style="animation-delay:1.0s"><tspan class="ok">[  OK  ]</tspan> loading automata <tspan class="d">........</tspan> <tspan class="v">dfa  dpda</tspan></text>
+<text class="l" x="32" y="178" style="animation-delay:1.7s"><tspan class="ok">[  OK  ]</tspan> mounting /algorithms <tspan class="d">....</tspan> <tspan class="v">tapnap</tspan></text>
+<text class="l" x="32" y="202" style="animation-delay:2.4s"><tspan class="ok">[  OK  ]</tspan> starting services <tspan class="d">.......</tspan> <tspan class="v">nightcrawlers  karsoogh-26  ts-system  docqa</tspan></text>
+<text class="l" x="32" y="226" style="animation-delay:3.1s"><tspan class="ok">[  OK  ]</tspan> loading colony.ko <tspan class="d">.......</tspan> <tspan class="v">ant-q  ga-tsp  moaco</tspan></text>
+<text class="l" x="32" y="250" style="animation-delay:3.8s"><tspan class="ok">[  OK  ]</tspan> interests <tspan class="d">...............</tspan> <tspan class="v">systems  security  reinforcement learning</tspan></text>
+<text class="l" x="32" y="274" style="animation-delay:4.5s"><tspan class="w">[ WAIT ]</tspan> starting embodied-os <tspan class="d">....</tspan> <tspan class="w">waiting for a robot that never crashes</tspan></text>
+<rect class="c" x="32" y="304" width="10" height="3"/>
+</svg>

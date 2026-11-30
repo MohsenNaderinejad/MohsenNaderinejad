@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Mohsen Naderinejad: systems, security, reinforcement learning">
+  <img src="assets/boot.svg" width="100%" alt="Boot log: Mohsen Naderinejad, CS at the University of Tehran. Hardware, automata, algorithms, services and learning modules load; embodied-os is still waiting.">
 </p>
 
 <p align="center">
@@ -8,103 +8,89 @@
   <a href="https://mohsennaderinejad.github.io/ant-q-reinforcement-learning/">Ant-Q talk</a>
 </p>
 
-I'm a third-year CS student at the University of Tehran. I care about the layer where software meets hardware: compilers, runtimes, scheduling, secure execution. I want to make systems faster and cheaper to run, and then attack them to see where they break. My second direction is reinforcement learning, especially agents that have to pay for what they observe, where the real question is whether a measurement (or a question to a human) is worth its cost.
+I build things from the bottom up to see how they work, and then try to make them faster, cheaper and harder to break. I'm happiest in the layer between hardware and software: compilers, runtimes, scheduling, secure execution. My second direction is reinforcement learning, where I'm interested in agents that have to pay for what they observe. The two directions meet in embodied AI: a robot is a computer that can't afford to crash.
 
-I like building things from the bottom up to see how they work. The projects below are where that has led so far.
+## Questions I keep coming back to
 
-## How the work fits together
+> **What should a robot's operating system do when a sensor starts lying?**
+> Detecting the fault is the easy part. The hard part is staying useful while you do it.
 
-```mermaid
-flowchart BT
-    HW["<b>Hardware</b><br/>Mano Basic Computer"]
-    TH["<b>Theory of computation</b><br/>Automata-Simulator"]
-    AL["<b>Algorithms</b><br/>TapNap"]
-    SY["<b>Systems and servers</b><br/>NightCrawlers · TS-System · Karsoogh 26 · DocQA-LLM"]
-    RL["<b>Learning and optimization</b><br/>Ant-Q · GA for TSP · Multi-objective ACO"]
-    HW --> TH --> AL --> SY --> RL
-```
+> **When is a measurement worth what it costs?**
+> Sensing takes time, energy and sometimes a human's attention. An agent should know when to look and when to trust what it already knows.
 
-Read it bottom to top: a CPU built from gates, the machines that define what it can compute, the algorithms that run on top, the servers built from those algorithms, and the learning methods that decide what to do with all of it.
+> **How do you schedule when a missed deadline means something falls over?**
+> On a server, a late result is just slow. On a legged robot, it means the robot is on the floor.
 
-## Projects
+> **What does a secure execution environment look like when the attacker can touch the hardware?**
+> I'm new to hardware security, and this is the question pulling me in.
 
-### Hardware and theory
+## The stack
 
-**[Mano-Basic-Computer](https://github.com/MohsenNaderinejad/Mano-Basic-Computer)** · Logisim
+Every layer links to its section on the site. Read it top-down to see where I'm heading, or bottom-up to see how I got here.
+
+<a href="https://mohsennaderinejad.github.io/#layer-embodied"><img src="assets/stack-embodied.svg" width="100%" alt="embodied systems: next"></a>
+<a href="https://mohsennaderinejad.github.io/#layer-ml"><img src="assets/stack-ml.svg" width="100%" alt="learning and optimization: ant-q, ga-tsp, moaco"></a>
+<a href="https://mohsennaderinejad.github.io/#layer-sy"><img src="assets/stack-sy.svg" width="100%" alt="systems and servers: nightcrawlers, karsoogh-26, ts-system, docqa-llm"></a>
+<a href="https://mohsennaderinejad.github.io/#layer-al"><img src="assets/stack-al.svg" width="100%" alt="algorithms: tapnap"></a>
+<a href="https://mohsennaderinejad.github.io/#layer-th"><img src="assets/stack-th.svg" width="100%" alt="theory of computation: automata-simulator"></a>
+<a href="https://mohsennaderinejad.github.io/#layer-hw"><img src="assets/stack-hw.svg" width="100%" alt="hardware: mano-basic-computer"></a>
+
+## Today's colony
+
+<img src="assets/colony.svg" width="100%" alt="An ant colony solving today's random 40-city traveling salesman problem">
+
+Every night a [GitHub Action](.github/workflows/colony.yml) generates a new random 40-city map, runs an ant colony on it and redraws this picture. [The script](scripts/colony.py) is about 150 lines of standard-library Python. The amber web is the pheromone the colony left behind, and the bright line is the best tour, shown at each point where it improved. You can tune the colony yourself on [the site](https://mohsennaderinejad.github.io/#colony).
+
+## Featured
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MohsenNaderinejad/Mano-Basic-Computer"><img src="https://raw.githubusercontent.com/MohsenNaderinejad/Mano-Basic-Computer/main/images/main.png" alt="Mano Basic Computer top-level circuit"></a>
+<b><a href="https://github.com/MohsenNaderinejad/Mano-Basic-Computer">Mano Basic Computer</a></b><br>
 A 16-bit computer built from gates up, in 37 subcircuits. It fetches, decodes, executes and services interrupts.
-<details><summary>More</summary>
+</td>
+<td width="50%" valign="top">
+<a href="https://mohsennaderinejad.github.io/ant-q-reinforcement-learning/"><img src="https://raw.githubusercontent.com/MohsenNaderinejad/ant-q-reinforcement-learning/main/img/overview.jpg" alt="All 30 slides of the Ant-Q talk"></a>
+<b><a href="https://mohsennaderinejad.github.io/ant-q-reinforcement-learning/">Ant-Q: RL meets ant colonies</a></b><br>
+A talk and companion article on putting a Q-learning rule inside an ant colony, with a live double-bridge simulation.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MohsenNaderinejad/ga-tsp-operator-study"><img src="https://raw.githubusercontent.com/MohsenNaderinejad/ga-tsp-operator-study/main/figures/best_tour.png" alt="Best tour found by the genetic algorithm"></a>
+<b><a href="https://github.com/MohsenNaderinejad/ga-tsp-operator-study">GA operator study</a></b><br>
+Which GA operators actually matter on a 35-city TSP, checked against the exact optimum. The best run came within 0.36% of it.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MohsenNaderinejad/moaco-test-selection"><img src="https://raw.githubusercontent.com/MohsenNaderinejad/moaco-test-selection/main/figures/fig_release_exact.png" alt="ACO archives against the exact Pareto front"></a>
+<b><a href="https://github.com/MohsenNaderinejad/moaco-test-selection">Multi-objective ACO for test selection</a></b><br>
+Picks regression tests by trading time against coverage. It reaches 99.77% of the exact Pareto front's hypervolume.
+</td>
+</tr>
+</table>
 
-The ALU is assembled from single-bit slices, the control unit is split into one control logic unit per register, and the bus is driven by an encoder that turns every timing and decode signal into a three-bit select line. Only memory and flip-flops are Logisim built-ins.
-</details>
+**Also built:**
+- [**NightCrawlers**](https://github.com/MohsenNaderinejad/NightCrawlers): a 2D action game with an authoritative multiplayer server, about 13,500 lines of Python. Team of three, and I did most of it.
+- **Karsoogh 26**: the Django backend and game logic for a national math event, with 80 teams of three on the site at once.
+- [**TapNap**](https://github.com/MohsenNaderinejad/TapNap): five constrained routing problems on a freight network, in C++.
+- [**Automata-Simulator**](https://github.com/MohsenNaderinejad/Automata-Simulator): DFA and DPDA simulators that explain every accept and reject.
+- [**TS-System**](https://github.com/MohsenNaderinejad/TS-System): a terminal exam platform in C++17, about 4,800 lines.
+- [**DocQA-LLM**](https://github.com/MohsenNaderinejad/DocQA-LLM): a retrieval-augmented question-answering backend in Django.
+- [**MSCS-GAME**](https://github.com/MohsenNaderinejad/MSCS-GAME): a Godot puzzle adventure built by a team of eight.
 
-**[Automata-Simulator](https://github.com/MohsenNaderinejad/Automata-Simulator)** · C++
-DFA and DPDA simulators that validate a machine, run it step by step and explain why a string is accepted or rejected.
-<details><summary>More</summary>
+## Toolbox
 
-The DFA side finds unreachable and dead states and checks whether the language is empty. The DPDA side enforces determinism, supports epsilon transitions and accepts by final state or by empty stack, printing the stack after every move.
-</details>
-
-**[TapNap](https://github.com/MohsenNaderinejad/TapNap)** · C++
-Five routing and analytics problems on a freight network, each solved with attention to the complexity bound.
-<details><summary>More</summary>
-
-Bottleneck queries on a changing fleet, shortest paths with one refuel, routing through timed traffic signals, both constraints at once, and order statistics with a balanced tree written from scratch.
-</details>
-
-### Systems and servers
-
-**[NightCrawlers](https://github.com/MohsenNaderinejad/NightCrawlers)** · Python
-A 2D action game with an online multiplayer mode backed by an authoritative game server. About 13,500 lines. Team of three; I did most of it.
-<details><summary>More</summary>
-
-The game engine, the multiplayer server, the matchmaker and the level editor are all written from scratch. The only runtime dependencies are Pygame and orjson.
-</details>
-
-**Karsoogh 26** · Django
-The backend and game logic for a live event of Karsoogh, a national math enrichment program for NODET schools: 80 teams of three, all on the site at once.
-<details><summary>More</summary>
-
-I wrote the reservation cap, the expiry timers, floor reordering and the duel rules. The rest of the stack was other people's work.
-</details>
-
-**[TS-System](https://github.com/MohsenNaderinejad/TS-System)** · C++17
-A terminal exam platform. Teachers build, publish and grade exams; students sit them under a time limit and get a report card with rank and class average. About 4,800 lines.
-
-**[DocQA-LLM](https://github.com/MohsenNaderinejad/DocQA-LLM)** · Django, DRF
-A document question-answering backend: upload `.docx` files, chunk and embed them, and answer questions using only what's in the documents. Built to a specification from Roshan.
-
-### Learning and optimization
-
-**[ant-q-reinforcement-learning](https://github.com/MohsenNaderinejad/ant-q-reinforcement-learning)** · [open the talk](https://mohsennaderinejad.github.io/ant-q-reinforcement-learning/)
-A 30-slide talk and a companion article on Ant-Q, the 1995 algorithm that puts a Q-learning rule inside an ant colony.
-<details><summary>More</summary>
-
-The extended version (39 slides) adds returns, off-policy learning, a convergence sketch, a live double-bridge simulation and a four-city hand trace.
-</details>
-
-**[ga-tsp-operator-study](https://github.com/MohsenNaderinejad/ga-tsp-operator-study)** · Python
-How much each operator in a genetic algorithm actually matters on a 35-city TSP, checked against the exact optimum. The best run came within 0.36% of it.
-<details><summary>More</summary>
-
-Across 24 operator combinations the choice matters a lot (Kruskal-Wallis p ≈ 4 × 10⁻¹²), but the top three tie within seed noise. Roulette selection only works when steady-state replacement supplies the pressure it lacks, and a bigger population beats more generations at equal run time.
-</details>
-
-**[moaco-test-selection](https://github.com/MohsenNaderinejad/moaco-test-selection)** · Python
-An archive-based multi-objective ant colony that picks regression tests by trading test time against uncovered requirements. It reaches 99.77% of the exact Pareto front's hypervolume.
-<details><summary>More</summary>
-
-It beat both baselines in every seed. The study also shows why a weighted sum isn't enough: on the 12-test instance, 6 of the 10 exact Pareto points can't be reached by any choice of weights.
-</details>
-
-### For fun
-
-**[MSCS-GAME (SphinxUT)](https://github.com/MohsenNaderinejad/MSCS-GAME)** · Godot
-A puzzle adventure set in a stylized math and CS department, built by a team of eight.
-
-## Tools I actually use
-
-`Python` `C++` `C` `Django` `Git` `Linux` `Logisim`
+| | |
+|---|---|
+| **Languages** | Python, C++17, C, Bash, GDScript |
+| **Systems** | Linux, TCP sockets, multithreading, lock-based concurrency, digital logic in Logisim, CMake, Make |
+| **Backend** | Django, Django REST Framework, REST API design, row-level locking with the Django ORM, SQLAlchemy, pytest |
+| **AI and optimization** | retrieval-augmented generation, LangChain, sentence-transformer embeddings, ant colony and genetic algorithms, integer programming with SciPy |
+| **Data and experiments** | NumPy, SciPy, Pandas, Matplotlib, Seaborn, Jupyter, nonparametric testing (Kruskal-Wallis, Mann-Whitney) |
+| **Workflow** | Git, GitHub Actions, LaTeX |
+| **Certificates** | Quera: [Backend with Django](https://quera.org/certificate/AA6ubH1V/), [Linux System Administration](https://quera.org/certificate/ioUx9Bpm/), [Data Analysis with Python](https://quera.org/certificate/TjLPxlct/), [Git](https://quera.org/certificate/yPqP1jO9/) |
 
 ## Outside of code
 
-I'm a teaching assistant at the University of Tehran and have held five TA appointments so far, in courses including Advanced Programming and multivariable calculus.
+I'm a teaching assistant at the University of Tehran and have held five appointments so far: Advanced Programming, Basic Programming (C++ and Python), Linear Algebra, and Calculus I and II. I write the oral exam rubrics used to tell whether a student understands a submitted solution or just copied it.
