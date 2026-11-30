@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Mohsen Naderinejad: systems, security, reinforcement learning">
+  <style>
+    .bg { fill: #0e0f12; }
+    .name { font: 700 38px 'IBM Plex Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace; fill: #eef0f3; }
+    .prompt { font: 500 15px 'IBM Plex Mono', Consolas, 'Courier New', monospace; fill: #f2a541; }
+    .line { font: 400 17px 'IBM Plex Mono', Consolas, 'Courier New', monospace; fill: #b9c0cc; opacity: 0; }
+    .l1 { animation: cycle 12s infinite 0s; }
+    .l2 { animation: cycle 12s infinite 4s; }
+    .l3 { animation: cycle 12s infinite 8s; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(6px); }
+      4% { opacity: 1; transform: translateY(0); }
+      30% { opacity: 1; transform: translateY(0); }
+      34% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 0; }
+    }
+    .cursor { fill: #f2a541; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .edge { stroke: #f2a541; stroke-width: 1.2; fill: none; stroke-dasharray: 6 5; animation: flow 3s linear infinite; }
+    .edge.dim { stroke: #3a3f4a; animation-duration: 5s; }
+    @keyframes flow { to { stroke-dashoffset: -44; } }
+    .node { fill: #0e0f12; stroke: #f2a541; stroke-width: 1.5; }
+    .node.dim { stroke: #5b6270; }
+    .tag { font: 500 11px 'IBM Plex Mono', Consolas, monospace; fill: #6d7584; letter-spacing: 1px; }
+  </style>
+  <rect class="bg" width="900" height="220" rx="12"/>
+
+  <!-- a small ant-colony graph on the right: amber edges carry pheromone -->
+  <g transform="translate(610,30)">
+    <path class="edge dim" d="M20 40 L120 20 M120 20 L230 70 M20 40 L60 140 M60 140 L170 160 M170 160 L230 70 M120 20 L170 160"/>
+    <path class="edge" d="M20 40 L120 20 L230 70 L170 160 L60 140 Z"/>
+    <circle class="node" cx="20" cy="40" r="5"/>
+    <circle class="node" cx="120" cy="20" r="5"/>
+    <circle class="node" cx="230" cy="70" r="5"/>
+    <circle class="node" cx="170" cy="160" r="5"/>
+    <circle class="node" cx="60" cy="140" r="5"/>
+    <circle class="node dim" cx="140" cy="90" r="4"/>
+  </g>
+
+  <text class="tag" x="44" y="48">CS @ UNIVERSITY OF TEHRAN</text>
+  <text class="name" x="44" y="98">Mohsen Naderinejad</text>
+  <text class="prompt" x="44" y="148">$</text>
+  <text class="line l1" x="64" y="148">make systems faster, cheaper, harder to break</text>
+  <text class="line l2" x="64" y="148">compilers · runtimes · scheduling · secure execution</text>
+  <text class="line l3" x="64" y="148">RL: when is a measurement worth what it costs?</text>
+  <rect class="cursor" x="44" y="168" width="10" height="3"/>
+</svg>
